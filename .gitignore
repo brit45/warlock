@@ -1,0 +1,8 @@
+*.bin
+.idea/
+.vscode/
+boot/kernel_sectors.inc
+info.txt
+kernel/*.o
+os-image
+ext2_partition.dd
